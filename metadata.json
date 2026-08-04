@@ -1,0 +1,6 @@
+{
+  "name": "GLOSSY AUTO - Detailing & Restoration ERP",
+  "description": "System ERP & Management Dashboard untuk Bengkel Auto Detailing dan Restorasi Glossy Auto dengan tema warna profesional hitam, putih, dan abu-abu soft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
